@@ -1,4 +1,5 @@
 #Implementation of Floyd's Cycle-Finding Algorithm (Tortoise and Hare Algorithm) in Python
+# (For Singly Linked List)
 class Node:
     def __init__(self, data):
         self.data = data
